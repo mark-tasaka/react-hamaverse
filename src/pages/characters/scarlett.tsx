@@ -22,6 +22,7 @@ import scarlett16 from './img/scarlett/scarlett-16.png';
 import scarlett17 from './img/scarlett/scarlett-17.png';
 import scarlett18 from './img/scarlett/scarlett-18.png';
 import scarlett19 from './img/scarlett/scarlett-19.png';
+import scarlett20 from './img/scarlett/scarlett-20.png';
 
 const Scarlett: React.FC = () => {
   return (
@@ -341,6 +342,26 @@ const Scarlett: React.FC = () => {
           </p>
           <p>
             Scarlett and <Link to="/character-bios/SnakeEyes">Snake Eyes</Link> use the tomato sauce from an MRE as blood, faking their deaths on the cyborgs' video feed (on the other side, Serpentor Khan and Dr. Mindbender believe they are dead). They call the Pit, and the Tomahawk, piloted by <Link to="/character-bios/WildBill">Wild Bill</Link> and Lift Ticket, soon arrives. The tech team aboard to collect the Blue Ninja parts is Mainframe, Airtight, and Black Hat (Issue #304).
+          </p>
+        </section>
+
+                <section className="profile-block">
+          <h2 className="profile-block-title">Dr. Venom's Easter Egg Strikes in the High Sierras</h2>
+          <img src={scarlett20} alt="Scarlett is attacked by Snake Eyes when the Easter Egg is activated" className="profile-block-img" />
+          <p className="italics">
+            Many years ago, in the early days of the team, Scarlett, <Link to="/character-bios/SnakeEyes">Snake Eyes</Link>, and Zap were captured by Cobra and taken to Springfield. Scarlett and Zap were taken to a holding cell, whereas <Link to="/character-bios/SnakeEyes">Snake Eyes</Link> was taken to <Link to="/character-bios/Venom">Dr. Venom</Link>'s laboratory underneath Video World, where he was hooked up to the Brainwave Scanner. <Link to="/character-bios/Venom">Dr. Venom</Link> planted an Easter Egg deep inside <Link to="/character-bios/SnakeEyes">Snake Eyes</Link>' mind, where it would stay dormant until activated. Once activated, the Easter Egg would make <Link to="/character-bios/SnakeEyes">Snake Eyes</Link> an agent of Cobra.
+          </p>
+          <p className="italics">
+            Years later, Dr. Mindbender, working with Alpha-001 on Cobra Island, becomes aware of the Easter Egg as images of the attic of <Link to="/character-bios/SnakeEyes">Snake Eyes</Link>' mind flash on the Brainwave Scanner's screen. Dr. Mindbender realizes what the images are. Dr. Mindbender and Alpha-001 access <Link to="/character-bios/SnakeEyes">Snake Eyes</Link>' memories inside the Brainwave Scanner and find the Easter Egg. They activate it, triggering the Easter Egg inside the minds of <Link to="/character-bios/SnakeEyes">Snake Eyes</Link>, <Link to="/character-bios/Dawn">Dawn Mareno</Link>, and <Link to="/character-bios/SeanCollins">Sean Collins</Link>, who all share the same memories, via the Brainwave Scanner (Issue #329).
+          </p>
+          <p>
+            Scarlett is with <Link to="/character-bios/SnakeEyes">Snake Eyes</Link> and <Link to="/character-bios/Timber">Timber</Link> in their cabin in the High Sierras when the Easter Egg is activated. A powerful storm that night has interrupted communications with the Pit. While Scarlett is eating dinner with <Link to="/character-bios/SnakeEyes">Snake Eyes</Link>, the Easter Egg activates. <Link to="/character-bios/SnakeEyes">Snake Eyes</Link> screams, puts his hand over his face, and yells at her to run (Issue #329).
+          </p>
+          <p>
+            <Link to="/character-bios/SnakeEyes">Snake Eyes</Link> puts his mask on and draws his sword, to Scarlett's shock. He attacks her, and she flees the cabin. <Link to="/character-bios/SnakeEyes">Snake Eyes</Link> chases after Scarlett, with <Link to="/character-bios/Timber">Timber</Link> in pursuit of <Link to="/character-bios/SnakeEyes">Snake Eyes</Link>. Scarlett flees, slips, and falls down a slope, landing in front of a grizzly bear. The bear attacks the unarmed Scarlett. While this is occurring, <Link to="/character-bios/SnakeEyes">Snake Eyes</Link> enters the attic of his mind, finds the Easter Egg, and destroys it, breaking free from its control.
+          </p>
+          <p>
+            <Link to="/character-bios/Timber">Timber</Link> jumps toward the bear to protect Scarlett. The bear tosses <Link to="/character-bios/Timber">Timber</Link> aside and wounds Scarlett, striking her arm. <Link to="/character-bios/SnakeEyes">Snake Eyes</Link> arrives, jumps on the bear, and drives his sword through the bear's skull, killing it. In the rain, <Link to="/character-bios/SnakeEyes">Snake Eyes</Link> embraces the wounded Scarlett, with <Link to="/character-bios/Timber">Timber</Link> watching nearby (Issue #330).
           </p>
         </section>
 
