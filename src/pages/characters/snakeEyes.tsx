@@ -29,6 +29,7 @@ import snakeEyes23 from './img/snakeEyes/snakeEyes_23.png';
 import snakeEyes24 from './img/snakeEyes/snakeEyes_24.png';
 import snakeEyes25 from './img/snakeEyes/snakeEyes_25.png';
 import snakeEyes26 from './img/snakeEyes/snakeEyes_26.png';
+import snakeEyes27 from './img/snakeEyes/snakeEyes_27.png';
 
 const SnakeEyes: React.FC = () => {
   return (
@@ -431,6 +432,20 @@ const SnakeEyes: React.FC = () => {
           </p>
           <p>
             Snake Eyes and <Link to="/character-bios/Scarlett">Scarlett</Link> use the tomato sauce from an MRE as blood, faking their deaths on the cyborgs' video feed (on the other side, Serpentor Khan and Dr. Mindbender believe they are dead). They call the Pit, and the Tomahawk, piloted by <Link to="/character-bios/WildBill">Wild Bill</Link> and Lift Ticket, soon arrives. The tech team aboard to collect the Blue Ninja parts is Mainframe, Airtight, and Black Hat (Issue #304).
+          </p>
+        </section>
+
+                <section className="profile-block">
+          <h2 className="profile-block-title">Dr. Venom's Easter Egg</h2>
+          <img src={snakeEyes27} alt="Dr. Venom's Easter Egg is activated in Snake Eyes' mind" className="profile-block-img" />
+          <p>
+            When Snake Eyes was first captured by Cobra and subjected to the Brainwave Scanner in <Link to="/character-bios/Venom">Dr. Venom</Link>'s laboratory beneath the Video World in Springfield, <Link to="/character-bios/Venom">Dr. Venom</Link> planted an Easter Egg inside Snake Eyes' mind, which remains dormant until activated. The Easter Egg is designed to make Snake Eyes an agent of Cobra.
+          </p>
+          <p>
+            Years later, <Link to="/character-bios/Dawn">Dawn Mareno</Link>, who possesses Snake Eyes' memories, is on a mission in Sierra Gordon when she suffers a concussion from the explosion of a Terror Dome. The concussion unlocks the memory of <Link to="/character-bios/Venom">Dr. Venom</Link> planting the Easter Egg (Issue #328).
+          </p>
+          <p>
+            On Cobra Island, now under the control of Alpha-001, Dr. Mindbender discovers images appearing on the Brainwave Scanner, triggered by the memories surfacing in <Link to="/character-bios/Dawn">Dawn</Link>. The images depict the attic of Snake Eyes' mind, the symbolic representation of his memories. Dr. Mindbender realizes what the images are. Dr. Mindbender and Alpha-001 access Snake Eyes' memories inside the Brainwave Scanner and find the Easter Egg. They activate it, triggering the Easter Egg inside the minds of Snake Eyes, <Link to="/character-bios/Dawn">Dawn Mareno</Link>, and <Link to="/character-bios/SeanCollins">Sean Collins</Link>, who all share the same memories, via the Brainwave Scanner (Issue #329).
           </p>
         </section>
 
