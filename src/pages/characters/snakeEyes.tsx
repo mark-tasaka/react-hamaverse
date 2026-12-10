@@ -31,6 +31,7 @@ import snakeEyes25 from './img/snakeEyes/snakeEyes_25.png';
 import snakeEyes26 from './img/snakeEyes/snakeEyes_26.png';
 import snakeEyes27 from './img/snakeEyes/snakeEyes_27.png';
 import snakeEyes28 from './img/snakeEyes/snakeEyes_28.png';
+import snakeEyes29 from './img/snakeEyes/snakeEyes_29.png';
 
 const SnakeEyes: React.FC = () => {
   return (
@@ -461,6 +462,23 @@ const SnakeEyes: React.FC = () => {
           </p>
           <p>
             While pursuing <Link to="/character-bios/Scarlett">Scarlett</Link>, Snake Eyes accesses the attic of his mind and finds the Easter Egg. He destroys the Easter Egg, freeing himself from its control. While this is happening, <Link to="/character-bios/Timber">Timber</Link> runs past Snake Eyes and attacks the bear. The bear tosses <Link to="/character-bios/Timber">Timber</Link> away and wounds <Link to="/character-bios/Scarlett">Scarlett</Link>. Snake Eyes jumps at the bear and drives his blade through the bear's skull, killing it. In the rain, Snake Eyes embraces the wounded <Link to="/character-bios/Scarlett">Scarlett</Link>, with <Link to="/character-bios/Timber">Timber</Link> watching nearby (Issue #330).
+          </p>
+        </section>
+
+                <section className="profile-block">
+          <h2 className="profile-block-title">Freeing Dawn from the Easter Egg</h2>
+          <img src={snakeEyes29} alt="Snake Eyes frees Dawn from the Easter Egg" className="profile-block-img" />
+          <p>
+            When <Link to="/character-bios/Dawn">Dawn Mareno</Link> returns to the Pit from her mission in Sierra Gordon, she reports the flashbacks of <Link to="/character-bios/Venom">Dr. Venom</Link>'s Easter Egg to <Link to="/character-bios/Duke">Duke</Link> and <Link to="/character-bios/Stalker">Stalker</Link>. <Link to="/character-bios/Dawn">Dawn</Link> agrees to be locked up voluntarily in the Pit. While being escorted to the holding cell by Law & Order, <Link to="/character-bios/Roadblock">Roadblock</Link>, and <Link to="/character-bios/Jinx">Jinx</Link>, the Easter Egg is activated (Issue #329). <Link to="/character-bios/Dawn">Dawn</Link> overpowers the Joes, knocking Law & Order, <Link to="/character-bios/Roadblock">Roadblock</Link>, and <Link to="/character-bios/Jinx">Jinx</Link> unconscious.
+          </p>
+          <p>
+            Through the camera system, Mainframe locates <Link to="/character-bios/Dawn">Dawn</Link> in the training area. <Link to="/character-bios/Duke">Duke</Link> orders Mainframe to contain <Link to="/character-bios/Dawn">Dawn</Link> there (Issue #330).
+          </p>
+          <p>
+            The Tomahawk arrives in the High Sierras to retrieve Snake Eyes and <Link to="/character-bios/Scarlett">Scarlett</Link> in the heavy rain. The Joes believe Snake Eyes is under the control of <Link to="/character-bios/Venom">Dr. Venom</Link>'s Easter Egg. On board the Tomahawk are Shockwave and <Link to="/character-bios/RockRoll">Rock 'n Roll</Link>. Shockwave is armed with a tranquilizer dart gun to immobilize Snake Eyes. As soon as Snake Eyes and <Link to="/character-bios/Scarlett">Scarlett</Link> step off the Tomahawk, Snake Eyes disarms Shockwave. <Link to="/character-bios/Scarlett">Scarlett</Link> explains that Snake Eyes went into his own memories and destroyed the Easter Egg.
+          </p>
+          <p>
+            Snake Eyes and <Link to="/character-bios/Scarlett">Scarlett</Link> return to the Pit. Snake Eyes enters the training area unarmed, showing <Link to="/character-bios/Dawn">Dawn</Link> he means her no harm. <Link to="/character-bios/Dawn">Dawn</Link> appears and attacks Snake Eyes. Snake Eyes disarms her. Snake Eyes uses the Arashikage mindset to capture <Link to="/character-bios/Dawn">Dawn</Link>'s attention. Snake Eyes then uses the kuro-kage mind meld to enter <Link to="/character-bios/Dawn">Dawn</Link>'s mind. Inside her mind, represented by the attic, Snake Eyes finds the Easter Egg and destroys it, setting <Link to="/character-bios/Dawn">Dawn</Link> free (Issue #331).
           </p>
         </section>
 
