@@ -23,6 +23,7 @@ import scarlett17 from './img/scarlett/scarlett-17.png';
 import scarlett18 from './img/scarlett/scarlett-18.png';
 import scarlett19 from './img/scarlett/scarlett-19.png';
 import scarlett20 from './img/scarlett/scarlett-20.png';
+import scarlett21 from './img/scarlett/scarlett-21.png';
 
 const Scarlett: React.FC = () => {
   return (
@@ -61,6 +62,26 @@ const Scarlett: React.FC = () => {
           <img src={scarlett3} alt="Snake Eyes returning from the hospital" className="profile-block-img" />
           <p>
             <Link to="/character-bios/SnakeEyes">Snake Eyes</Link> returns to the G.I. Joe team after six months in the hospital. He could have retired on disability but chooses to stay. Scarlett wants to resume her relationship with him, but he gently pushes her away (<Link to="/comic-issues/Issue27">Issue #27</Link>).
+          </p>
+        </section>
+
+                <section className="profile-block">
+          <h2 className="profile-block-title">Escape from Springfield</h2>
+          <img src={scarlett21} alt="Scarlett, Zap, and Billy escape from Springfield" className="profile-block-img" />
+          <p>
+            Scarlett, <Link to="/character-bios/Zap">Zap</Link>, and <Link to="/character-bios/SnakeEyes">Snake Eyes</Link> are captured, gassed unconscious, and taken to the Cobra-occupied town of Springfield. <Link to="/character-bios/SnakeEyes">Snake Eyes</Link> is subjected to <Link to="/character-bios/Venom">Dr. Venom</Link>'s Brainwave Scanner, while Scarlett and <Link to="/character-bios/Zap">Zap</Link> are locked in a cell shared with <Link to="/character-bios/Billy">Billy</Link>, a captured anti-Cobra youth. When Scarlett and <Link to="/character-bios/Zap">Zap</Link> wake up, they are still hallucinating from the drugs used on them.
+          </p>
+          <p>
+            Later that day, Cobra guards slip cups of water and bread on a tray into the cell. Once the guards are gone, <Link to="/character-bios/Billy">Billy</Link> tells Scarlett and <Link to="/character-bios/Zap">Zap</Link> that the water is drugged, and demonstrates how to neutralize the drugs by placing the water near the light bulb. With the drugs neutralized, Scarlett and <Link to="/character-bios/Zap">Zap</Link> drink the water and pretend to have passed out. <Link to="/character-bios/Billy">Billy</Link> then starts screaming about the anti-Cobra underground meeting happening that night. The guards hear this over the monitor and decide to take <Link to="/character-bios/Billy">Billy</Link> to <Link to="/character-bios/Venom">Dr. Venom</Link> to learn more. Two guards enter the cell, and Scarlett and <Link to="/character-bios/Zap">Zap</Link> knock them out and take their uniforms.
+          </p>
+          <p>
+            Dressed in Cobra uniforms, Scarlett and <Link to="/character-bios/Zap">Zap</Link> escort <Link to="/character-bios/Billy">Billy</Link> past the guard in the control room. He tells them to bring <Link to="/character-bios/Billy">Billy</Link> to <Link to="/character-bios/Venom">Dr. Venom</Link> for interrogation, reminding them to change into civilian clothes before reaching the surface. Scarlett and <Link to="/character-bios/Zap">Zap</Link> acquire civilian clothing and steal a car. Inside, <Link to="/character-bios/Billy">Billy</Link> tells them how the town became indoctrinated into Cobra: it started as a pyramid scheme selling household products door-to-door and morphed into indoctrination meetings.
+          </p>
+          <p>
+            <Link to="/character-bios/Billy">Billy</Link> directs Scarlett and <Link to="/character-bios/Zap">Zap</Link> to Video World, where <Link to="/character-bios/SnakeEyes">Snake Eyes</Link> is being held in <Link to="/character-bios/Venom">Dr. Venom</Link>'s basement lab. They enter the arcade, which is filled with youths. <Link to="/character-bios/Billy">Billy</Link> points out that several of them are junior Cobra officers. The youths recognize <Link to="/character-bios/Billy">Billy</Link>, and they attack the trio (one of the video machines turns out to be a functional laser). <Link to="/character-bios/SnakeEyes">Snake Eyes</Link> breaks free from <Link to="/character-bios/Venom">Dr. Venom</Link>'s lab and bursts through the door into the arcade. The three Joes and <Link to="/character-bios/Billy">Billy</Link> flee, escaping in the stolen car outside.
+          </p>
+          <p>
+            <Link to="/character-bios/Billy">Billy</Link> gives the Joes directions to the Springfield Municipal Airport, their way home. They arrive at the airport and find the aircraft that had transported them to Springfield. They sneak up on the ground crew and tie them up. As the Joes are about to board, <Link to="/character-bios/Zap">Zap</Link> tells <Link to="/character-bios/Billy">Billy</Link> to come with them. <Link to="/character-bios/Billy">Billy</Link> says he has to stay: his family is here, hiding underground and working against Cobra. The Joes depart, and <Link to="/character-bios/Billy">Billy</Link> remains in Springfield (Issue #10).
           </p>
         </section>
 
