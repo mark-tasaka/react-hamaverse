@@ -30,6 +30,7 @@ import snakeEyes24 from './img/snakeEyes/snakeEyes_24.png';
 import snakeEyes25 from './img/snakeEyes/snakeEyes_25.png';
 import snakeEyes26 from './img/snakeEyes/snakeEyes_26.png';
 import snakeEyes27 from './img/snakeEyes/snakeEyes_27.png';
+import snakeEyes28 from './img/snakeEyes/snakeEyes_28.png';
 
 const SnakeEyes: React.FC = () => {
   return (
@@ -446,6 +447,20 @@ const SnakeEyes: React.FC = () => {
           </p>
           <p>
             On Cobra Island, now under the control of Alpha-001, Dr. Mindbender discovers images appearing on the Brainwave Scanner, triggered by the memories surfacing in <Link to="/character-bios/Dawn">Dawn</Link>. The images depict the attic of Snake Eyes' mind, the symbolic representation of his memories. Dr. Mindbender realizes what the images are. Dr. Mindbender and Alpha-001 access Snake Eyes' memories inside the Brainwave Scanner and find the Easter Egg. They activate it, triggering the Easter Egg inside the minds of Snake Eyes, <Link to="/character-bios/Dawn">Dawn Mareno</Link>, and <Link to="/character-bios/SeanCollins">Sean Collins</Link>, who all share the same memories, via the Brainwave Scanner (Issue #329).
+          </p>
+        </section>
+
+                <section className="profile-block">
+          <h2 className="profile-block-title">Breaking Free of the Easter Egg</h2>
+          <img src={snakeEyes28} alt="Snake Eyes breaks free from the Easter Egg" className="profile-block-img" />
+          <p>
+            When the Easter Egg is activated, Snake Eyes, <Link to="/character-bios/Scarlett">Scarlett</Link>, and <Link to="/character-bios/Timber">Timber</Link> are at their cabin in the High Sierras. A powerful storm has interrupted communications with the Pit. While eating dinner with <Link to="/character-bios/Scarlett">Scarlett</Link>, the Easter Egg activates. Snake Eyes screams, puts his hand over his face, and yells at <Link to="/character-bios/Scarlett">Scarlett</Link> to run (Issue #329).
+          </p>
+          <p>
+            Snake Eyes puts his mask on and draws his sword, to the shock of <Link to="/character-bios/Scarlett">Scarlett</Link>. Snake Eyes attacks <Link to="/character-bios/Scarlett">Scarlett</Link>, which causes her to flee the cabin. Snake Eyes chases after her, with <Link to="/character-bios/Timber">Timber</Link> in pursuit of Snake Eyes. <Link to="/character-bios/Scarlett">Scarlett</Link> flees, slips, and falls down a slope, landing in front of a grizzly bear.
+          </p>
+          <p>
+            While pursuing <Link to="/character-bios/Scarlett">Scarlett</Link>, Snake Eyes accesses the attic of his mind and finds the Easter Egg. He destroys the Easter Egg, freeing himself from its control. While this is happening, <Link to="/character-bios/Timber">Timber</Link> runs past Snake Eyes and attacks the bear. The bear tosses <Link to="/character-bios/Timber">Timber</Link> away and wounds <Link to="/character-bios/Scarlett">Scarlett</Link>. Snake Eyes jumps at the bear and drives his blade through the bear's skull, killing it. In the rain, Snake Eyes embraces the wounded <Link to="/character-bios/Scarlett">Scarlett</Link>, with <Link to="/character-bios/Timber">Timber</Link> watching nearby (Issue #330).
           </p>
         </section>
 
