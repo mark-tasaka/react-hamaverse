@@ -27,6 +27,7 @@ import snakeEyes21 from './img/snakeEyes/snakeEyes_21.png';
 import snakeEyes22 from './img/snakeEyes/snakeEyes_22.png';
 import snakeEyes23 from './img/snakeEyes/snakeEyes_23.png';
 import snakeEyes24 from './img/snakeEyes/snakeEyes_24.png';
+import snakeEyes25 from './img/snakeEyes/snakeEyes_25.png';
 
 const SnakeEyes: React.FC = () => {
   return (
@@ -333,6 +334,32 @@ const SnakeEyes: React.FC = () => {
           </p>
           <p>
             On their way to the cabin, <Link to="/character-bios/Duke">Duke</Link> tells <Link to="/character-bios/Scarlett">Scarlett</Link>, "Anabasis is a go" — indicating that G.I. Joe is reactivated (Issue #156).
+          </p>
+        </section>
+
+                <section className="profile-block">
+          <h2 className="profile-block-title">The Brainwave Scanner at the Silent Castle</h2>
+          <img src={snakeEyes25} alt="Snake Eyes is brainwashed at the Silent Castle" className="profile-block-img" />
+          <p>
+            With the code phrase "Anabasis is a go," Snake Eyes and <Link to="/character-bios/Scarlett">Scarlett</Link>'s first mission with the reactivated G.I. Joe team is to infiltrate the Silent Castle. The mission is led by <Link to="/character-bios/Duke">Duke</Link>, and the other members of the team are <Link to="/character-bios/RockRoll">Rock 'n Roll</Link>, <Link to="/character-bios/Roadblock">Roadblock</Link>, Mainframe, and <Link to="/character-bios/Stalker">Stalker</Link>.
+          </p>
+          <p>
+            Outfitted with scuba gear, Snake Eyes and <Link to="/character-bios/Scarlett">Scarlett</Link> infiltrate the castle through the storm drain system while the others launch a main assault. Shortly after entering the castle, the pair are confronted by Snake Eyes' sword brother, <Link to="/character-bios/StormShadow">Storm Shadow</Link>, who has been brainwashed by the Brainwave Scanner to be a servant of Cobra. A battle ensues. <Link to="/character-bios/StormShadow">Storm Shadow</Link> stabs Snake Eyes through the thigh with his sword, and Snake Eyes knocks <Link to="/character-bios/StormShadow">Storm Shadow</Link> unconscious with a non-lethal strike to the head.
+          </p>
+          <p>
+            <Link to="/character-bios/Scarlett">Scarlett</Link> patches Snake Eyes' wound and carries him over her shoulder so that they can complete their mission (Issue #158). Snake Eyes and <Link to="/character-bios/Scarlett">Scarlett</Link> reach the inner chamber, where they confront Cobra's inner circle: a battle-armored <Link to="/character-bios/CobraCommander">Cobra Commander</Link>, Destro, Dr. Mindbender, and a brainwashed <Link to="/character-bios/Billy">Billy</Link> and <Link to="/character-bios/Baroness">Baroness</Link>. A battle ensues. Snake Eyes removes and destroys the helmet of <Link to="/character-bios/CobraCommander">Cobra Commander</Link>'s battle armor, disabling the armor.
+          </p>
+          <p>
+            Snake Eyes and <Link to="/character-bios/Scarlett">Scarlett</Link> disengage and head toward <Link to="/character-bios/Duke">Duke</Link>'s position. They run into a wave of B.A.T.s. <Link to="/character-bios/StormShadow">Storm Shadow</Link>, now free from the effects of the Brainwave Scanner, arrives to help. The B.A.T.s come between Snake Eyes and <Link to="/character-bios/Scarlett">Scarlett</Link>. <Link to="/character-bios/StormShadow">Storm Shadow</Link> destroys several B.A.T.s and grabs <Link to="/character-bios/Scarlett">Scarlett</Link> as <Link to="/character-bios/Billy">Billy</Link>, the <Link to="/character-bios/Baroness">Baroness</Link>, and Dr. Mindbender overpower the injured Snake Eyes. <Link to="/character-bios/StormShadow">Storm Shadow</Link> carries <Link to="/character-bios/Scarlett">Scarlett</Link> as he jumps out of the castle's window with her (Issue #159).
+          </p>
+          <p>
+            Snake Eyes is subjected to the Brainwave Scanner and becomes a loyal Cobra agent. Meanwhile, <Link to="/character-bios/StormShadow">Storm Shadow</Link> takes <Link to="/character-bios/Scarlett">Scarlett</Link> to the Borovian International Airport, where he surrenders to <Link to="/character-bios/Duke">Duke</Link>. <Link to="/character-bios/Scarlett">Scarlett</Link> tells <Link to="/character-bios/Duke">Duke</Link> that <Link to="/character-bios/StormShadow">Storm Shadow</Link> claims the Brainwave Scanner programming has worn off and he is no longer under the control of Cobra (Issue #160).
+          </p>
+          <p>
+            The Joes take <Link to="/character-bios/StormShadow">Storm Shadow</Link> to the Pit III, where he is held in custody as a prisoner. The Joes soon discover they cannot contain an Arashikage ninja, as <Link to="/character-bios/StormShadow">Storm Shadow</Link> displays that he has free range of the facility (Issue #161). One night, <Link to="/character-bios/StormShadow">Storm Shadow</Link> escapes the Pit through the water pipe, arriving at the water tower. He is determined to free Snake Eyes from the effects of the Brainwave Scanner.
+          </p>
+          <p>
+            When <Link to="/character-bios/StormShadow">Storm Shadow</Link> passes the outer fence, he is confronted by <Link to="/character-bios/Scarlett">Scarlett</Link> and Spirit. <Link to="/character-bios/Scarlett">Scarlett</Link> knows <Link to="/character-bios/StormShadow">Storm Shadow</Link> is seeking to find and free Snake Eyes from the effects of the Brainwave Scanner. She tells him, "You find him and you need help on extraction, you call me, you understand?" Spirit tosses <Link to="/character-bios/StormShadow">Storm Shadow</Link> a backpack and tells him it contains a change of clothes and cash, which the Joes pooled together (Issue #163).
           </p>
         </section>
 
