@@ -28,6 +28,7 @@ import snakeEyes22 from './img/snakeEyes/snakeEyes_22.png';
 import snakeEyes23 from './img/snakeEyes/snakeEyes_23.png';
 import snakeEyes24 from './img/snakeEyes/snakeEyes_24.png';
 import snakeEyes25 from './img/snakeEyes/snakeEyes_25.png';
+import snakeEyes26 from './img/snakeEyes/snakeEyes_26.png';
 
 const SnakeEyes: React.FC = () => {
   return (
@@ -360,6 +361,26 @@ const SnakeEyes: React.FC = () => {
           </p>
           <p>
             When <Link to="/character-bios/StormShadow">Storm Shadow</Link> passes the outer fence, he is confronted by <Link to="/character-bios/Scarlett">Scarlett</Link> and Spirit. <Link to="/character-bios/Scarlett">Scarlett</Link> knows <Link to="/character-bios/StormShadow">Storm Shadow</Link> is seeking to find and free Snake Eyes from the effects of the Brainwave Scanner. She tells him, "You find him and you need help on extraction, you call me, you understand?" Spirit tosses <Link to="/character-bios/StormShadow">Storm Shadow</Link> a backpack and tells him it contains a change of clothes and cash, which the Joes pooled together (Issue #163).
+          </p>
+        </section>
+
+                <section className="profile-block">
+          <h2 className="profile-block-title">Freed by His Sword Brother</h2>
+          <img src={snakeEyes26} alt="Snake Eyes is freed from the Brainwave Scanner by Storm Shadow" className="profile-block-img" />
+          <p>
+            <Link to="/character-bios/StormShadow">Storm Shadow</Link> waits for Snake Eyes at his secret Manhattan water tower lair. A Cobra helicopter carrying the brainwashed Snake Eyes and <Link to="/character-bios/Billy">Billy</Link> arrives. <Link to="/character-bios/StormShadow">Storm Shadow</Link> throws his sword into the rotor blades, causing the helicopter to crash. Snake Eyes and <Link to="/character-bios/Billy">Billy</Link> jump free. Snake Eyes and <Link to="/character-bios/StormShadow">Storm Shadow</Link> battle. As the two fall from the rooftop as a result of the helicopter crashing into it, <Link to="/character-bios/StormShadow">Storm Shadow</Link> uses the Arashikage mindset on Snake Eyes, breaking him free from the effects of the Brainwave Scanner.
+          </p>
+          <p>
+            When the two land safely on the ground, they are now allies. Snake Eyes and <Link to="/character-bios/StormShadow">Storm Shadow</Link> walk away together. Their next mission is to break <Link to="/character-bios/Billy">Billy</Link> free from the Brainwave Scanner (Issue #164).
+          </p>
+          <p>
+            Prior to his death, <Link to="/character-bios/Venom">Dr. Venom</Link> inserted his consciousness into the Brainwave Scanner. During the time between the disbanding and reactivation of G.I. Joe, <Link to="/character-bios/Venom">Dr. Venom</Link>'s consciousness took over the brainwashed <Link to="/character-bios/Billy">Billy</Link>.
+          </p>
+          <p>
+            Snake Eyes and <Link to="/character-bios/StormShadow">Storm Shadow</Link> travel up the Manhattan high rise where <Link to="/character-bios/StormShadow">Storm Shadow</Link>'s water tower base is located. They find <Link to="/character-bios/Billy">Billy</Link> hanging onto the Cobra helicopter that crashed into the high rise. Snake Eyes and <Link to="/character-bios/StormShadow">Storm Shadow</Link> confront <Link to="/character-bios/Billy">Billy</Link>, and a battle ensues. Snake Eyes knocks <Link to="/character-bios/Billy">Billy</Link> unconscious.
+          </p>
+          <p>
+            That night, Snake Eyes and <Link to="/character-bios/StormShadow">Storm Shadow</Link> take <Link to="/character-bios/Billy">Billy</Link> to Broca Beach. They infiltrate the Wax Museum and enter Dr. Mindbender's lab below. There, they hook <Link to="/character-bios/Billy">Billy</Link> up to the Brainwave Scanner. Inside the scanner, Snake Eyes and <Link to="/character-bios/StormShadow">Storm Shadow</Link> take <Link to="/character-bios/Venom">Dr. Venom</Link>'s avatar to the attic, where the spirit of <Link to="/character-bios/Kwinn">Kwinn</Link> takes him away. <Link to="/character-bios/Billy">Billy</Link> is freed from <Link to="/character-bios/Venom">Dr. Venom</Link>'s control and the effects of the Brainwave Scanner (Issue #165).
           </p>
         </section>
 
