@@ -32,6 +32,7 @@ import snakeEyes26 from './img/snakeEyes/snakeEyes_26.png';
 import snakeEyes27 from './img/snakeEyes/snakeEyes_27.png';
 import snakeEyes28 from './img/snakeEyes/snakeEyes_28.png';
 import snakeEyes29 from './img/snakeEyes/snakeEyes_29.png';
+import snakeEyes30 from './img/snakeEyes/snakeEyes_30.png';
 
 const SnakeEyes: React.FC = () => {
   return (
@@ -479,6 +480,20 @@ const SnakeEyes: React.FC = () => {
           </p>
           <p>
             Snake Eyes and <Link to="/character-bios/Scarlett">Scarlett</Link> return to the Pit. Snake Eyes enters the training area unarmed, showing <Link to="/character-bios/Dawn">Dawn</Link> he means her no harm. <Link to="/character-bios/Dawn">Dawn</Link> appears and attacks Snake Eyes. Snake Eyes disarms her. Snake Eyes uses the Arashikage mindset to capture <Link to="/character-bios/Dawn">Dawn</Link>'s attention. Snake Eyes then uses the kuro-kage mind meld to enter <Link to="/character-bios/Dawn">Dawn</Link>'s mind. Inside her mind, represented by the attic, Snake Eyes finds the Easter Egg and destroys it, setting <Link to="/character-bios/Dawn">Dawn</Link> free (Issue #331).
+          </p>
+        </section>
+
+                <section className="profile-block">
+          <h2 className="profile-block-title">Freeing Sean Collins from the Easter Egg</h2>
+          <img src={snakeEyes30} alt="Snake Eyes frees Sean Collins from the Easter Egg" className="profile-block-img" />
+          <p>
+            The Easter Egg activates inside <Link to="/character-bios/SeanCollins">Sean Collins</Link> while he is on a mission in Darklonia with Agent Helix and Beachhead (Issue #330). <Link to="/character-bios/SeanCollins">Sean</Link> goes rogue, destroys a Terror Dome, and leaves his team, driving away in a stolen Cobra Stinger. Helix and Beachhead provide a sitrep to <Link to="/character-bios/Duke">Duke</Link> inside the Pit. <Link to="/character-bios/Duke">Duke</Link>, Snake Eyes, <Link to="/character-bios/Scarlett">Scarlett</Link>, and <Link to="/character-bios/Roadblock">Roadblock</Link> depart in the C-130 to Darklonia to find <Link to="/character-bios/SeanCollins">Sean</Link>.
+          </p>
+          <p>
+            Over Darklonia, the C-130 pilots, <Link to="/character-bios/WildBill">Wild Bill</Link> and Lift Ticket, spot the Stinger that <Link to="/character-bios/SeanCollins">Sean</Link> stole. The C-130 slows down and descends above the Stinger. Snake Eyes jumps out of the C-130, in front of the path of the Stinger. Snake Eyes throws caltrops, popping the Stinger's tires and causing it to crash.
+          </p>
+          <p>
+            <Link to="/character-bios/SeanCollins">Sean</Link> jumps out of the Stinger and attacks Snake Eyes. Snake Eyes disarms <Link to="/character-bios/SeanCollins">Sean</Link> and pushes him away. As <Link to="/character-bios/SeanCollins">Sean</Link> runs toward Snake Eyes, Snake Eyes invokes the Arashikage mindset, allowing the two to be inserted into Snake Eyes' memories (the attic). Inside the attic, Snake Eyes finds the Easter Egg and destroys it, setting <Link to="/character-bios/SeanCollins">Sean</Link> free (Issue #332).
           </p>
         </section>
 
