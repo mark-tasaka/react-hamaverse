@@ -25,7 +25,7 @@ function Home() {
 
         <div className="update-log">
           <h2 className="update-log-title">Update Log</h2>
-          <p className="update-log-date">November 10, 2026</p>
+          <p className="update-log-date">December 10, 2026</p>
           <p className="update-log-entry">
             New sections added to <Link to="/character-bios/SnakeEyes">Snake Eyes</Link> and <Link to="/character-bios/Scarlett">Scarlett</Link>'s character bios. 
           </p>
