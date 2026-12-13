@@ -33,6 +33,7 @@ import snakeEyes27 from './img/snakeEyes/snakeEyes_27.png';
 import snakeEyes28 from './img/snakeEyes/snakeEyes_28.png';
 import snakeEyes29 from './img/snakeEyes/snakeEyes_29.png';
 import snakeEyes30 from './img/snakeEyes/snakeEyes_30.png';
+import snakeEyes31 from './img/snakeEyes/snakeEyes_31.png';
 
 const SnakeEyes: React.FC = () => {
   return (
@@ -385,6 +386,26 @@ const SnakeEyes: React.FC = () => {
           </p>
           <p>
             That night, Snake Eyes and <Link to="/character-bios/StormShadow">Storm Shadow</Link> take <Link to="/character-bios/Billy">Billy</Link> to Broca Beach. They infiltrate the Wax Museum and enter Dr. Mindbender's lab below. There, they hook <Link to="/character-bios/Billy">Billy</Link> up to the Brainwave Scanner. Inside the scanner, Snake Eyes and <Link to="/character-bios/StormShadow">Storm Shadow</Link> take <Link to="/character-bios/Venom">Dr. Venom</Link>'s avatar to the attic, where the spirit of <Link to="/character-bios/Kwinn">Kwinn</Link> takes him away. <Link to="/character-bios/Billy">Billy</Link> is freed from <Link to="/character-bios/Venom">Dr. Venom</Link>'s control and the effects of the Brainwave Scanner (Issue #165).
+          </p>
+        </section>
+
+                <section className="profile-block">
+          <h2 className="profile-block-title">The Russian Arashikage and the Death of Billy</h2>
+          <img src={snakeEyes31} alt="The Russian Arashikage Dojo and the Blue Ninja attack" className="profile-block-img" />
+          <p>
+            Snake Eyes, <Link to="/character-bios/StormShadow">Storm Shadow</Link>, and <Link to="/character-bios/Billy">Billy</Link> discover a dojo in the Brighton Beach neighborhood of Brooklyn, featuring the Arashikage hexagram on the window and the words "Arashikage Dojo" in Russian. The three enter the dojo. They learn the dojo is a Russian offshoot of the Arashikage Clan, developed in the Vladivostok gulag in the later part of the war (Issue #169).
+          </p>
+          <p>
+            Snake Eyes is present as <Link to="/character-bios/StormShadow">Storm Shadow</Link> speaks with the Master of the Russian Dojo and learns the history behind the dojo. The <Link to="/character-bios/HardMaster">Hard Master</Link>'s oldest brother, the Middle Master, was on a secret mission during the war, masquerading as a Siberian Hunter. He was wounded, captured, and imprisoned in the Vladivostok gulag. <Link to="/character-bios/StormShadow">Storm Shadow</Link> tells the Master he was told his uncle died in the war. The Master explains that in the gulag, the Middle Master defeated a massive tattooed prisoner who tried to take his bread, which impressed the other prisoners. The Middle Master began training the prisoners in Arashikage ninjitsu, and the tattooed giant became his first acolyte, which is how the Russian Arashikage Clan was born. The Middle Master trained the prisoners for twenty years, until his death, and was buried in the gulag. When the gulag closed, the tattooed giant returned to Moscow and established the Russian Arashikage Clan. The Master explains that the tattooed giant was his father, and that he brought the Russian Arashikage Clan to Brooklyn twenty years ago (Issue #170).
+          </p>
+          <p>
+            The Russian Master explains there was a schism within the Russian Arashikage Dojo, with a breakaway faction embracing technology and enhancing their bodies with cybernetics. This faction became the Blue Ninja cyborgs. While he is explaining this, a van carrying two Blue Ninja cyborgs drives in front of the dojo. A Blue Ninja fires an RPG at the dojo (Issue #171).
+          </p>
+          <p>
+            The Blue Ninja enter the wreckage of the dojo, where they are confronted by Snake Eyes, <Link to="/character-bios/StormShadow">Storm Shadow</Link>, <Link to="/character-bios/Billy">Billy</Link>, and the Russian Master. <Link to="/character-bios/Billy">Billy</Link> is killed. Snake Eyes takes vengeance, killing the two Blue Ninja cyborgs (Issue #172).
+          </p>
+          <p>
+            Snake Eyes and <Link to="/character-bios/StormShadow">Storm Shadow</Link> infiltrate <Link to="/character-bios/CobraCommander">Cobra Commander</Link>'s bed chamber at Broca Beach at night. They wake up a sleeping <Link to="/character-bios/CobraCommander">Cobra Commander</Link> and deliver <Link to="/character-bios/Billy">Billy</Link>'s body (Issue #173).
           </p>
         </section>
 
