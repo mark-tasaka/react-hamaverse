@@ -382,7 +382,7 @@ const StormShadow: React.FC = () => {
             The Middle Master starts training the prisoners in Arashikage ninjitsu. The tattooed giant becomes his first acolyte, and the Russian Arashikage Clan was born. For the next twenty years, until his death, the Middle Master trains the prisoners in Arashikage ninjitsu. The Middle Master is buried in the gulag.
           </p>
           <p>
-            When the gulag closes, the tattooed giant returns to Moscow, where he establishes the Russian Arashikage Clan. The Master explains that the tattooed giant was his father, and that he brought the Russian Arashikage Clan to Brooklyn twenty years ago (Issue #170).
+            When the gulag closes, the tattooed giant returns to Moscow, where he establishes the Russian Arashikage Clan. The Master explains that the tattooed giant was his father, and that he brought the teaching of the Russian Arashikage Clan to Brooklyn twenty years ago (Issue #170).
           </p>
         </section>
         
