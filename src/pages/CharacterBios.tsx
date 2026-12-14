@@ -74,6 +74,7 @@ import UnnamedImg from './img/portraits/unnamed.jpg';
 import Fred23Img from './img/portraits/fred23.jpg';
 import TimberImg from './img/portraits/timber.jpg';
 import QuickKickImg from './img/portraits/quickKick.jpg';
+import HeatherImg from './img/portraits/heather.jpg';
 
 
 
@@ -1233,6 +1234,22 @@ const CHARACTERS: Character[] = [
       month: 'March',
     },
   },
+  {
+    name: 'Heather Collins',
+    img: HeatherImg,
+    link: '/character-bios/HeatherCollins',
+    rank: 5,
+    faction: 'Civilian',
+    secondaryFaction: '',
+    status: 'Alive',
+    introduced: {
+      issueNumber: 30,
+      publisher: 'Marvel',
+      issueLabel: 'Issue 30',
+      year: '1984',
+      month: 'December',
+    },
+  }
 
 ];
 
