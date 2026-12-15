@@ -29,10 +29,10 @@ const SeanCollins: React.FC = () => {
             Sean's parents are Cobra agents. His father is a Crimson Guardsman named <Link to="/character-bios/FredBroca">Fred Broca</Link>, the original Fred in the Fred series of Crimson Guards. The Broca family purchases a home next to Fort Wadsworth on Staten Island. Sean, a preteen at the time, moves in with his family. Sean's parents set up Cobra surveillance equipment in their home (Issue #30). One day, Destro and <Link to="/character-bios/Firefly">Firefly</Link> arrive at the family's home and collect Sean's father for a mission of great importance (Issue #31).
           </p>
           <p>
-            A week later, Sean's father returns home. Sean and Heather run out to greet him, only to discover that the man claiming to be their father is a different person, though he looks the same — the man who greets them is actually Fred II, who has had plastic surgery to resemble all the other Freds in the series (Issue #32).
+            A week later, Sean's father returns home. Sean and <Link to="/character-bios/HeatherCollins">Heather</Link> run out to greet him, only to discover that the man claiming to be their father is a different person, though he looks the same — the man who greets them is actually Fred II, who has had plastic surgery to resemble all the other Freds in the series (Issue #32).
           </p>
           <p>
-            The Brocas are at the mall when Spirit grabs Fred II by the shoulder and tells him he'd better come along for some questions. Mrs. Broca strikes Spirit in the head with her purse, while Sean and Heather kick his kneecaps, knocking him to the ground. The family flees.
+            The Brocas are at the mall when Spirit grabs Fred II by the shoulder and tells him he'd better come along for some questions. Mrs. Broca strikes Spirit in the head with her purse, while Sean and <Link to="/character-bios/HeatherCollins">Heather</Link> kick his kneecaps, knocking him to the ground. The family flees.
           </p>
           <p>
             They run to the parking lot and jump into their car. Mrs. Broca throws grenades into the parked G.I. Joe V.A.M.P., destroying it. The Joes are forced to commandeer Bongo the Balloon Bear's van, taking <Link to="/character-bios/Candy">Bongo</Link> along as the driver, and chase the Broca family through the streets of Staten Island. Eventually, the Brocas escape (Issue #33).
@@ -43,13 +43,13 @@ const SeanCollins: React.FC = () => {
           <h2 className="profile-block-title">Leaving Cobra</h2>
           <img src={sean2} alt="The Broca family leaving Cobra" className="profile-block-img" />
           <p>
-            Fred II falls ill with pneumonia. His wife calls a doctor, but Fred II insists on returning to duty despite the doctor's advice. After the doctor leaves, Sean's parents argue. Fred II tells his wife, "Why should you care? I'm not your real husband. Your real husband is dead." Mrs. Broca cries, saying she'd thought he might have cared. With tears in their eyes, Sean and Heather watch the scene play out from the next room. Fred II then departs, taking the car on a mission (Issue #42).
+            Fred II falls ill with pneumonia. His wife calls a doctor, but Fred II insists on returning to duty despite the doctor's advice. After the doctor leaves, Sean's parents argue. Fred II tells his wife, "Why should you care? I'm not your real husband. Your real husband is dead." Mrs. Broca cries, saying she'd thought he might have cared. With tears in their eyes, Sean and <Link to="/character-bios/HeatherCollins">Heather</Link> watch the scene play out from the next room. Fred II then departs, taking the car on a mission (Issue #42).
           </p>
           <p>
             Days later, Fred II returns home with <Link to="/character-bios/SnakeEyes">Snake Eyes</Link> and <Link to="/character-bios/StormShadow">Storm Shadow</Link>. He tells his adopted family that he was wrong, and that it took real friends to show him he'd been used by Cobra. Looking at his family, he says, "I am not your husband and father — I am a burnt-out <Link to="/character-bios/Wade">Wade Collins</Link> wearing Fred's face." Wade tells them that <Link to="/character-bios/SnakeEyes">Snake Eyes</Link> and <Link to="/character-bios/StormShadow">Storm Shadow</Link> will help them start new lives away from Cobra, and that they don't need to stay with him.
           </p>
           <p>
-            As Wade walks out of the house, Heather and Sean call out "Dad" — truly accepting Wade as their father for the first time. Tears fill his eyes. Wade turns to see his wife holding a suitcase. "Wade," she says, "we have a long drive ahead of us to start our new life together" (Issue #43).
+            As Wade walks out of the house, <Link to="/character-bios/HeatherCollins">Heather</Link> and Sean call out "Dad" — truly accepting Wade as their father for the first time. Tears fill his eyes. Wade turns to see his wife holding a suitcase. "Wade," she says, "we have a long drive ahead of us to start our new life together" (Issue #43).
           </p>
         </section>
 
@@ -57,7 +57,7 @@ const SeanCollins: React.FC = () => {
           <h2 className="profile-block-title">Welcoming Marina to the Family</h2>
           <img src={sean3} alt="Sean and Heather meeting their stepsister Marina" className="profile-block-img" />
           <p>
-            Years pass. The Collins family moves to another part of America, away from Cobra. One day, <Link to="/character-bios/SnakeEyes">Snake Eyes</Link>, <Link to="/character-bios/StormShadow">Storm Shadow</Link>, <Link to="/character-bios/Scarlett">Scarlett</Link>, and <Link to="/character-bios/Stalker">Stalker</Link> arrive with a new addition to the family: their adopted sister, <Link to="/character-bios/Marina">Marina</Link>, whose family was killed in Borovia from ethnic cleansing. <Link to="/character-bios/SnakeEyes">Snake Eyes</Link> had brought <Link to="/character-bios/Marina">Marina</Link> back to America.  Sean, Heather and their parents welcome <Link to="/character-bios/Marina">Marina</Link> to her new family (Issue #108).
+            Years pass. The Collins family moves to another part of America, away from Cobra. One day, <Link to="/character-bios/SnakeEyes">Snake Eyes</Link>, <Link to="/character-bios/StormShadow">Storm Shadow</Link>, <Link to="/character-bios/Scarlett">Scarlett</Link>, and <Link to="/character-bios/Stalker">Stalker</Link> arrive with a new addition to the family: their adopted sister, <Link to="/character-bios/Marina">Marina</Link>, whose family was killed in Borovia from ethnic cleansing. <Link to="/character-bios/SnakeEyes">Snake Eyes</Link> had brought <Link to="/character-bios/Marina">Marina</Link> back to America.  Sean, <Link to="/character-bios/HeatherCollins">Heather</Link> and their parents welcome <Link to="/character-bios/Marina">Marina</Link> to her new family (Issue #108).
           </p>
         </section>
 
