@@ -9,6 +9,7 @@ import heather3 from './img/heather/heather_3.png';
 import heather4 from './img/heather/heather_4.png';
 import heather5 from './img/heather/heather_5.png';
 import heather6 from './img/heather/heather_6.png';
+import heather7 from './img/heather/heather_7.png';
 
 const HeatherCollins: React.FC = () => {
   return (
@@ -92,6 +93,23 @@ const HeatherCollins: React.FC = () => {
           </p>
           <p>
             Heather extracts the data. As she is about to leave, the <Link to="/character-bios/Baroness">Baroness</Link> arrives, saying that Dr. Mindbender could not have sent her, as he is out of town. <Link to="/character-bios/Zartan">Zartan</Link> appears in the guise of Dr. Mindbender, saying that his orthodontist convention was cancelled and he came back to Springfield. The <Link to="/character-bios/Baroness">Baroness</Link> believes <Link to="/character-bios/Zartan">Zartan</Link>, and Heather departs with the data. She returns to the car parked outside, with <Link to="/character-bios/Wade">Wade</Link> waiting inside. They drive off (Issue #234).
+          </p>
+        </section>
+
+                <section className="profile-block">
+          <h2 className="profile-block-title">Rescuing Her Parents from the Brainwave Scanner</h2>
+          <img src={heather7} alt="Heather and Dawn rescue the Collins family from the Brainwave Scanner" className="profile-block-img" />
+          <p>
+            Things go smoothly in the Collins household for some time, until one day their neighbor, Fred 57, reports his suspicions about the Collins family to the authorities. Cobra raids the Collins home, with <Link to="/character-bios/Wade">Wade</Link> and his wife putting up a resistance. Heather is out shopping when the raid occurs. <Link to="/character-bios/Wade">Wade</Link> and his wife are arrested and taken away.
+          </p>
+          <p>
+            As they are being hauled away, Heather arrives at their neighbor's house, armed. She ties up Fred 57 and his family and obtains access to the family's secret room, containing uniforms and weapons (Issue #238). Heather obtains Fred 57's Crimson Guard Immortal uniform and weapons. She travels to the basement of the Springfield Community Center, where her parents have been taken. Her parents, along with Senator Ling-Torres, are hooked up to the Brainwave Scanner.
+          </p>
+          <p>
+            Outside the lab, Heather runs into <Link to="/character-bios/Dawn">Dawn Mareno</Link>, disguised as a Springfield police officer. The two join forces. Outside, waiting in a van for <Link to="/character-bios/Dawn">Dawn</Link>, are <Link to="/character-bios/Zartan">Zartan</Link>, <Link to="/character-bios/StormShadow">Storm Shadow</Link>, <Link to="/character-bios/SeanCollins">Sean Collins</Link> (as <Link to="/character-bios/SnakeEyes">Snake Eyes</Link>), and Obake Obaasan (Issue #239). Heather and <Link to="/character-bios/Dawn">Dawn</Link> infiltrate the lab and free Heather's parents and Senator Ling-Torres from the Brainwave Scanner. <Link to="/character-bios/Wade">Wade</Link> sees the body language of <Link to="/character-bios/SnakeEyes">Snake Eyes</Link> on the monitor and realizes that it is <Link to="/character-bios/SeanCollins">Sean</Link>, his son. <Link to="/character-bios/Dawn">Dawn</Link> hooks Dr. Mindbender up to the scanner while Heather inserts a virus through a USB drive.
+          </p>
+          <p>
+            Obake Obaasan, <Link to="/character-bios/SeanCollins">Sean</Link>, <Link to="/character-bios/StormShadow">Storm Shadow</Link>, and <Link to="/character-bios/Zartan">Zartan</Link> enter. Heather and her parents embrace <Link to="/character-bios/SeanCollins">Sean</Link> (Issue #240). The Dreadnoks arrive, and <Link to="/character-bios/Zartan">Zartan</Link> and the Dreadnoks work with the group, allowing them to escape (Issue #241).
           </p>
         </section>
 
