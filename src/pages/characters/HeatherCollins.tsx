@@ -6,6 +6,7 @@ import './css/CharacterProfile.css';
 import heather1 from './img/heather/heather_1.png';
 import heather2 from './img/heather/heather_2.png';
 import heather3 from './img/heather/heather_3.png';
+import heather4 from './img/heather/heather_4.png';
 
 const HeatherCollins: React.FC = () => {
   return (
@@ -24,10 +25,10 @@ const HeatherCollins: React.FC = () => {
             Heather's parents are Cobra agents. Her father is a Crimson Guardsman named <Link to="/character-bios/FredBroca">Fred Broca</Link>, the original Fred in the Fred series of Crimson Guards. The Broca family purchases a home next to Fort Wadsworth on Staten Island, and Heather moves in with her family. Heather's parents set up Cobra surveillance equipment in their home (Issue #30). One day, Destro and <Link to="/character-bios/Firefly">Firefly</Link> arrive at the family's home and collect Heather's father for a mission of great importance (Issue #31).
           </p>
           <p>
-            A week later, Heather's father returns home. Heather and <Link to="/character-bios/SeanCollins">Sean</Link> run out to greet him, only to discover that the man claiming to be their father is a different person, though he looks the same. The man who greets them is actually Fred II, who has had plastic surgery to resemble all the other Freds in the series (Issue #32).
+            A week later, Heather's father returns home. Heather and <Link to="/character-bios/SeanCollins">Sean</Link> run out to greet him, only to discover that the man claiming to be their father is a different person, though he looks the same. The man who greets them is actually <Link to="/character-bios/Wade">Fred II</Link>, who has had plastic surgery to resemble all the other Freds in the series (Issue #32).
           </p>
           <p>
-            The Brocas are at the mall when Spirit grabs Fred II by the shoulder and tells him he had better come along for some questions. Mrs. Broca strikes Spirit in the head with her purse, while Heather and <Link to="/character-bios/SeanCollins">Sean</Link> kick his kneecaps, knocking him to the ground. The family flees.
+            The Brocas are at the mall when Spirit grabs <Link to="/character-bios/Wade">Fred II</Link> by the shoulder and tells him he had better come along for some questions. Mrs. Broca strikes Spirit in the head with her purse, while Heather and <Link to="/character-bios/SeanCollins">Sean</Link> kick his kneecaps, knocking him to the ground. The family flees.
           </p>
           <p>
             They run to the parking lot and jump into their car. Mrs. Broca throws grenades into the parked G.I. Joe V.A.M.P., destroying it. The Joes are forced to commandeer Bongo the Balloon Bear's van, taking <Link to="/character-bios/Candy">Bongo</Link> along as the driver, and chase the Broca family through the streets of Staten Island. Eventually, the Brocas escape (Issue #33).
@@ -38,10 +39,10 @@ const HeatherCollins: React.FC = () => {
           <h2 className="profile-block-title">Leaving Cobra</h2>
           <img src={heather2} alt="The Broca family leaving Cobra" className="profile-block-img" />
           <p>
-            Fred II falls ill with pneumonia. His wife calls a doctor, but Fred II insists on returning to duty despite the doctor's advice. After the doctor leaves, Heather's parents argue. Fred II tells his wife, "Why should you care? I'm not your real husband. Your real husband is dead." Mrs. Broca cries, saying she had thought he might have cared. With tears in their eyes, Heather and <Link to="/character-bios/SeanCollins">Sean</Link> watch the scene play out from the next room. Fred II then departs, taking the car on a mission (Issue #42).
+            <Link to="/character-bios/Wade">Fred II</Link> falls ill with pneumonia. His wife calls a doctor, but <Link to="/character-bios/Wade">Fred II</Link> insists on returning to duty despite the doctor's advice. After the doctor leaves, Heather's parents argue. <Link to="/character-bios/Wade">Fred II</Link> tells his wife, "Why should you care? I'm not your real husband. Your real husband is dead." Mrs. Broca cries, saying she had thought he might have cared. With tears in their eyes, Heather and <Link to="/character-bios/SeanCollins">Sean</Link> watch the scene play out from the next room. <Link to="/character-bios/Wade">Fred II</Link> then departs, taking the car on a mission (Issue #42).
           </p>
           <p>
-            Days later, Fred II returns home with <Link to="/character-bios/SnakeEyes">Snake Eyes</Link> and <Link to="/character-bios/StormShadow">Storm Shadow</Link>. He tells his adopted family that he was wrong, and that it took real friends to show him he had been used by Cobra. Looking at his family, he says, "I am not your husband and father — I am a burnt-out <Link to="/character-bios/Wade">Wade Collins</Link> wearing Fred's face." <Link to="/character-bios/Wade">Wade</Link> tells them that <Link to="/character-bios/SnakeEyes">Snake Eyes</Link> and <Link to="/character-bios/StormShadow">Storm Shadow</Link> will help them start new lives away from Cobra, and that they do not need to stay with him.
+            Days later, <Link to="/character-bios/Wade">Fred II</Link> returns home with <Link to="/character-bios/SnakeEyes">Snake Eyes</Link> and <Link to="/character-bios/StormShadow">Storm Shadow</Link>. He tells his adopted family that he was wrong, and that it took real friends to show him he had been used by Cobra. Looking at his family, he says, "I am not your husband and father — I am a burnt-out <Link to="/character-bios/Wade">Wade Collins</Link> wearing Fred's face." <Link to="/character-bios/Wade">Wade</Link> tells them that <Link to="/character-bios/SnakeEyes">Snake Eyes</Link> and <Link to="/character-bios/StormShadow">Storm Shadow</Link> will help them start new lives away from Cobra, and that they do not need to stay with him.
           </p>
           <p>
             As <Link to="/character-bios/Wade">Wade</Link> walks out of the house, Heather and <Link to="/character-bios/SeanCollins">Sean</Link> call out "Dad," truly accepting <Link to="/character-bios/Wade">Wade</Link> as their father for the first time. Tears fill his eyes. <Link to="/character-bios/Wade">Wade</Link> turns to see his wife holding a suitcase. "Wade," she says, "we have a long drive ahead of us to start our new life together" (Issue #43).
@@ -53,6 +54,20 @@ const HeatherCollins: React.FC = () => {
           <img src={heather3} alt="Heather and Sean meeting their adopted sister Marina" className="profile-block-img" />
           <p>
             Years pass. The Collins family moves to another part of America, away from Cobra. One day, <Link to="/character-bios/SnakeEyes">Snake Eyes</Link>, <Link to="/character-bios/StormShadow">Storm Shadow</Link>, <Link to="/character-bios/Scarlett">Scarlett</Link>, and <Link to="/character-bios/Stalker">Stalker</Link> arrive with a new addition to the family: their adopted sister, <Link to="/character-bios/Marina">Marina</Link>, whose family was killed in Borovia from ethnic cleansing. <Link to="/character-bios/SnakeEyes">Snake Eyes</Link> had brought <Link to="/character-bios/Marina">Marina</Link> back to America. Heather, <Link to="/character-bios/SeanCollins">Sean</Link>, and their parents welcome <Link to="/character-bios/Marina">Marina</Link> to her new family (Issue #108).
+          </p>
+        </section>
+
+                <section className="profile-block">
+          <h2 className="profile-block-title">A Sham Funeral and a Narrow Escape</h2>
+          <img src={heather4} alt="The Collins family survives Cobra's attack on their home" className="profile-block-img" />
+          <p className="italics">
+            After taking time to reflect on <Link to="/character-bios/SnakeEyes">Snake Eyes</Link>' letter (Issue #155), Heather's brother, <Link to="/character-bios/SeanCollins">Sean</Link>, decides to enlist in the Army. He goes on to complete Ranger, Airborne, and Special Forces schools, and serves two tours as a Special Forces operator in Afghanistan. He later joins G.I. Joe.
+          </p>
+          <p>
+            To keep <Link to="/character-bios/SnakeEyes">Snake Eyes</Link>' death a secret from Cobra, <Link to="/character-bios/Hawk">Hawk</Link> asks <Link to="/character-bios/SeanCollins">Sean</Link> to become <Link to="/character-bios/SnakeEyes">Snake Eyes</Link>, maintaining the illusion that he is still alive. To keep up appearances, a funeral is held for <Link to="/character-bios/SeanCollins">Sean</Link>, with no one outside G.I. Joe aware that he is actually alive. A funeral with full military honors is held for the family at Arlington National Cemetery, and a coffin is laid to rest. Heather's father, <Link to="/character-bios/Wade">Wade</Link>, questions his son's death, noting that the security at the funeral was far too lax, and he suspects the whole thing is a sham.
+          </p>
+          <p>
+            Wanting to punish the Collins family, <Link to="/character-bios/CobraCommander">Cobra Commander</Link> has <Link to="/character-bios/Firefly">Firefly</Link> plant explosives that detonate their house (Issue #215). Fortunately, <Link to="/character-bios/Wade">Wade</Link>'s instincts and knowledge of Cobra pay off. He hides his family in the basement, saving them from the blast. The basement conceals a secret escape tunnel leading to the garden shed, where cash, new passports, and other essentials are stashed away (Issue #216).
           </p>
         </section>
 
