@@ -8,6 +8,7 @@ import heather2 from './img/heather/heather_2.png';
 import heather3 from './img/heather/heather_3.png';
 import heather4 from './img/heather/heather_4.png';
 import heather5 from './img/heather/heather_5.png';
+import heather6 from './img/heather/heather_6.png';
 
 const HeatherCollins: React.FC = () => {
   return (
@@ -72,12 +73,17 @@ const HeatherCollins: React.FC = () => {
           </p>
         </section>
 
-                <section className="profile-block">
-          <h2 className="profile-block-title">Header</h2>
-          <img src={heather5} alt="Heather hacks Cobra's files in Springfield" className="profile-block-img" />
+        <section className="profile-block">
+          <h2 className="profile-block-title">A New Home in Springfield</h2>
+          <img src={heather5} alt="The Collins family moves to Springfield" className="profile-block-img" />
           <p>
             Heather's father, <Link to="/character-bios/Wade">Wade</Link>, moves the family to the Cobra-occupied town of Springfield, believing it is the last place Cobra would think to look for them. Heather's hacking skills allow the family to secure the home. <Link to="/character-bios/Wade">Wade</Link> assumes the identity of Fred 96. Heather runs scans throughout the new home, ensuring there are no snooping devices (Issue #233).
           </p>
+        </section>
+
+        <section className="profile-block">
+          <h2 className="profile-block-title">Hacking Cobra in Springfield</h2>
+          <img src={heather6} alt="Heather hacks Cobra's files in Springfield" className="profile-block-img" />
           <p>
             Once the family settles into their new home, <Link to="/character-bios/Wade">Wade</Link> drops Heather off at the Springfield Community Center, where she can hack critical Cobra files from the basement server room. Heather times her arrival to correspond with Dr. Mindbender's schedule, as he is out of town. She sees the <Link to="/character-bios/Baroness">Baroness</Link> and Destro, who is actually <Link to="/character-bios/Zartan">Zartan</Link> in disguise, enter the server room. Heather stealthily follows behind.
           </p>
