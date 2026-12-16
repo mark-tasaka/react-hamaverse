@@ -10,6 +10,7 @@ import heather4 from './img/heather/heather_4.png';
 import heather5 from './img/heather/heather_5.png';
 import heather6 from './img/heather/heather_6.png';
 import heather7 from './img/heather/heather_7.png';
+import heather8 from './img/heather/heather_8.png';
 
 const HeatherCollins: React.FC = () => {
   return (
@@ -110,6 +111,29 @@ const HeatherCollins: React.FC = () => {
           </p>
           <p>
             Obake Obaasan, <Link to="/character-bios/SeanCollins">Sean</Link>, <Link to="/character-bios/StormShadow">Storm Shadow</Link>, and <Link to="/character-bios/Zartan">Zartan</Link> enter. Heather and her parents embrace <Link to="/character-bios/SeanCollins">Sean</Link> (Issue #240). The Dreadnoks arrive, and <Link to="/character-bios/Zartan">Zartan</Link> and the Dreadnoks work with the group, allowing them to escape (Issue #241).
+          </p>
+        </section>
+
+                <section className="profile-block">
+          <h2 className="profile-block-title">Heather's Father Laid to Rest at Arlington</h2>
+          <img src={heather8} alt="Wade Collins' last mission and funeral" className="profile-block-img" />
+                    <p>
+            Heather's father, <Link to="/character-bios/Wade">Wade Collins</Link>, travels to the Cobra Island Casino Resort after receiving a letter from <Link to="/character-bios/SeanCollins">Sean</Link>. In the jungle outside the casino, <Link to="/character-bios/Wade">Wade</Link> meets <Link to="/character-bios/StormShadow">Storm Shadow</Link> and is later joined by <Link to="/character-bios/SeanCollins">Sean</Link> and <Link to="/character-bios/Laura">Laura 343</Link>, a Siegie who switched sides to rescue him.
+          </p>
+          <p>
+            Vipers attack, and <Link to="/character-bios/Wade">Wade</Link> is wounded. He orders a reluctant <Link to="/character-bios/SeanCollins">Sean</Link> to leave him behind and get <Link to="/character-bios/Laura">Laura</Link> off the island, because she sacrificed everything to save him. <Link to="/character-bios/SeanCollins">Sean</Link> and <Link to="/character-bios/Laura">Laura</Link> depart, while <Link to="/character-bios/StormShadow">Storm Shadow</Link> stays with <Link to="/character-bios/Wade">Wade</Link>.
+          </p>
+          <p>
+            Another wave of Vipers strikes, but <Link to="/character-bios/Scarlett">Scarlett</Link> and <Link to="/character-bios/Stalker">Stalker</Link> arrive to join the fight. The W.H.A.L.E. follows, carrying <Link to="/character-bios/SeanCollins">Sean</Link>, <Link to="/character-bios/Laura">Laura</Link>, <Link to="/character-bios/Dawn">Dawn</Link> (who escaped on her own), and a prisoner, <Link to="/character-bios/CobraCommander">Cobra Commander</Link>. The W.H.A.L.E.'s firepower forces the Vipers to retreat, and <Link to="/character-bios/SeanCollins">Sean</Link> and <Link to="/character-bios/StormShadow">Storm Shadow</Link> board the craft.
+          </p>
+          <p>
+            The W.H.A.L.E. enters Dr. Mindbender's lab through a hidden loading bay, where the group meets the original <Link to="/character-bios/SnakeEyes">Snake Eyes</Link>. As Serpentor Khan starts the countdown for the mutant virus bomb, the W.H.A.L.E. departs with <Link to="/character-bios/SnakeEyes">Snake Eyes</Link> aboard and <Link to="/character-bios/CobraCommander">Cobra Commander</Link> still a prisoner (Issue #300).
+          </p>
+          <p>
+            <Link to="/character-bios/Wade">Wade</Link> and <Link to="/character-bios/Laura">Laura</Link> are tasked with guarding <Link to="/character-bios/CobraCommander">Cobra Commander</Link> in the W.H.A.L.E.'s cargo hold as the Joes pull away from the island. <Link to="/character-bios/CobraCommander">Cobra Commander</Link> strikes <Link to="/character-bios/Laura">Laura</Link>, disarming her and seizing her pistol. <Link to="/character-bios/Wade">Wade</Link> throws himself at <Link to="/character-bios/CobraCommander">Cobra Commander</Link>, trying to prevent him from escaping on the jet sled. <Link to="/character-bios/CobraCommander">Cobra Commander</Link> shoots <Link to="/character-bios/Wade">Wade</Link>, killing him, and escapes on the jet sled (Issue #301).
+          </p>
+          <p>
+            <Link to="/character-bios/Wade">Wade Collins</Link> is buried with full military honors at Arlington National Cemetery. Heather is present with her mother and <Link to="/character-bios/SeanCollins">Sean</Link>. General <Link to="/character-bios/Hawk">Hawk</Link> presents the folded U.S. flag to Mrs. Collins (Issue #302).
           </p>
         </section>
 
